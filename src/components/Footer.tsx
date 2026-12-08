@@ -135,13 +135,10 @@ export const Footer: React.FC = () => {
         {/* Bottom Legal Row */}
         <div className="pt-8 flex flex-col md:flex-row items-center justify-between gap-6 text-xs text-[#8C8074]">
           
-          {/* Reserved corporate info placeholder */}
+          {/* Copyright */}
           <div className="text-center md:text-left">
             <p>
               © {new Date().getFullYear()} AMABLIA AGENCY · Todos los derechos reservados.
-            </p>
-            <p className="text-[11px] text-[#6E6357] mt-0.5">
-              [Datos societarios y fiscales: AMABLIA AGENCY S.L. — En trámite de formalización e inscripción mercantil]
             </p>
           </div>
 
